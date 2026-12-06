@@ -1,4 +1,4 @@
-# Hi, I'm 又屿 (Zoe) 👋
+# Hi, I'm Zoe 👋
 
 Senior undergraduate in **Electronic Science and Technology** at **Jiangsu Normal University** (Xuzhou, China), class of 2027. Preparing for the graduate entrance exam — **Shanghai Jiao Tong University, School of Integrated Circuits, Electronic Information (satellite engineering)**.
 
